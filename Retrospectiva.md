@@ -1,0 +1,3 @@
+Como equipo a lo largo del trabajo nos comunicamos mediante un grupo de WhatsApp y reuniones sincrónicas mediante Google Meet, 
+para maximizar las comunicaciones, ponernos de acuerdo en que tareas realiza cada uno, tomando en cuenta los roles de la metodología y siempre dispuestos a ayudarnos entre nosotros. 
+Por lo pronto esta forma de trabajar nos funciona, a medida que se requiera iremos implementando nuevas acciones para mejorar el desempeño en próximos Sprints. Como futura acción se necesitaría apoyar un poco más al equipo porque solo 8 de 10 llegamos hasta el final.
